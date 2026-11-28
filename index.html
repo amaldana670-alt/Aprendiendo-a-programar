@@ -2,6 +2,7 @@
 <html lang="es">
 
 <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aprendiendo a progamar HTML</title>
     <style>
         body {
@@ -71,6 +72,11 @@
             text-decoration: none;
             margin-left: 15px;
         }
+        @media (max-width: 600px) {
+                h1 { font-size: 28px; }
+                .botones { flex-direction: column;  align-items: center; }
+                nav { flex-direction: column; gap: 10px; }
+            }
     </style>
 </head>
 <body>
