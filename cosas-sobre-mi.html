@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Cosas sobre mi </title>
+        <style>
+            body {
+                background-color: beige;
+                color: black;
+                font-family: 'Segoe UI', Arial, sans-serif;
+                text-align: center;
+                font-size: 18px;
+                line-height: 1.6;
+                background-image: url(ono.jfif);
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+            }
+            nav {
+                background: linear-gradient(to right, purple, red, blue);
+                padding: 15px 20px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            nav a {
+                color: white;
+                text-decoration: none;
+                margin-left: 15px;
+            }
+            h1 {
+                color: red;
+                font-size: 42px;
+                font-weight: bold;
+                letter-spacing: 1px;
+                text-shadow: 0 0 10px darkred, 0 0 10px darkred;
+            }
+            h2 {
+                color: black;
+                font-size: 20px;
+                font-weight: bold;
+                letter-spacing: 1px;
+                text-shadow: 0 4px 10px gray;
+            }
+            button {
+                border-radius: 20px;
+                box-shadow: 0 4px 10px gray;
+                padding: 10px 20px;
+                border: none;
+                background-color: purple;
+                color: white;
+                font-size: 16px;
+                cursor: pointer;
+                transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+                box-align: right;
+            }
+            .Principal{
+                background: linear-gradient(to right, purple, violet);
+            }
+            .Secundario {
+                background: linear-gradient(to right, red, blue);
+            }
+            .botones {
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+            }
+            @media (max-width: 600px) {
+                h1 { font-size: 28px; }
+                .botones { flex-direction: column;  align-items: center; }
+                nav { flex-direction: column; gap: 10px; }
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <strong> Programar es vivir </strong>
+            <div>
+                <a href="index.html">Inicio</a>
+                <a href="cosas-sobre-mi.html">Cosas sobre mi</a>
+                <a href="#">Juegos que streameo</a>
+            </div>
+        </nav>
+        <h1> Descubre cosas sobre mi </h1>
+        <p> Aqui sabrás todo sobre mi</p>
+        <h2> Mucho gusto me presento, mi nombre es Mateo, conocido como MinecPlay en twitch, y Windows Tips en Tiktok,
+             principalmente quiero hacer saber que yo trato de divertirme lo más que pueda,
+             amo jugar Minecraft, Roblox, y los juegos que pueda, realmente son experiencias agradables y muy sensitivas para mi,
+              me gustaria hacerme famoso y asi obtener una mejor pc</h2>
+        <br>
+        <h3> Estos son mis canales </h3>
+        <br>
+        <div class="botones">
+              <a href="https://www.twitch.tv/MinecPlay">
+              <button class="Principal"> Cuenta de Twitch </button>
+              </a>
+              <br>
+              <br>
+
+              <a href="https://www.tiktok.com/@m4ti1_i">
+                <button class="Secundario"> Cuenta de Tiktok</button>
+              </a>
+              </div>
+    </body>
+</html>

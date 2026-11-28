@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Aprendiendo a progamar HTML</title>
+    <style>
+        body {
+            background-color: beige;
+            color: black;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            text-align: center;
+            font-size: 18px;
+            line-height: 1.6;
+
+        }
+        h1 {
+            color: Red;
+            font-size: 42px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px darkred, 0 0 30px darkred;
+            transition: transform 0.3s ease-out, text-shadow 0.3s ease-out;
+        }
+        h1:hover {
+            transform: translateY(-10px) scale(1.05);
+            text-shadow: 0 0 10px darkred;
+        }
+        img {
+            border-radius: 20px;
+            box-shadow: 0 0 10px gray, 0 0 30px gray;
+            transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+        }
+        img:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 10px 20px gray;
+        }
+        button {
+            border-radius: 20px;
+            box-shadow: 0 4px 10px gray;
+            padding: 10px 20px;
+            border: none;
+            background-color: green;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+        }
+        button:hover {
+            transform: scale(1.1) translateY(-5px);
+        }
+        p {
+            color: darkgray;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-weight: 100;
+            text-shadow: 0 4px 10px;
+        }
+        ul {
+            color: black;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            text-shadow: 0 0 10px gray, 0 0 30px gray; 
+        }
+        nav {
+            background-color: darksalmon;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <strong> Programar es vivir </strong>
+        <div>
+            <a href="index.html">Inicio</a>
+            <a href="cosas-sobre-mi.html">Cosas sobre mi</a>
+            <a href="#">Juegos que streameo</a>
+        </div>
+    </nav>
+    <h1> Nuevo programa </h1>
+    <p> Algunas veces es mejor soltar y avanzar </p>
+    <ul>
+        <li> Me gusta jugar futbol</li>
+        <li> Me gusta el minecraft</li>
+        <li> Me gusta hablar  con mis espectadores </li>
+        <li> Me gusta jugar con mis seguidores </li>
+    </ul>
+    <img src="ozi.jfif" alt="Describe tu foto aqui" width="100">
+    
+    <br>
+    <br>
+    <a href="https://www.twitch.tv/MinecPlay">
+    <button> Haz click para entrar a mi twitch </button>
+    </a>
+
+    <br>
+    <br>
+
+    <a href="https://www.tiktok.com/@m4ti1_i">
+        <button> Haz click para entrar a mi tiktok</button>
+    </a>
+</body>
+</html>
