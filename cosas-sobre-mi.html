@@ -52,7 +52,6 @@
                 font-size: 16px;
                 cursor: pointer;
                 transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
-                box-align: right;
             }
             .Principal{
                 background: linear-gradient(to right, purple, violet);
@@ -60,10 +59,26 @@
             .Secundario {
                 background: linear-gradient(to right, red, blue);
             }
+            .Principal:hover {
+                transform: scale(1.15) rotate(3deg);
+            }
+            .Secundario:hover {
+                transform: scale(1.15) rotate(3deg);
+            }
             .botones {
                 display: flex;
                 justify-content: center;
+                align-items: center;
                 gap: 20px;
+            }
+            .canal {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .canal img {
+                margin-top: 15px;
+                width: 500px;
             }
             @media (max-width: 600px) {
                 h1 { font-size: 28px; }
@@ -91,15 +106,21 @@
         <h3> Estos son mis canales </h3>
         <br>
         <div class="botones">
+
+            <div class="canal">
               <a href="https://www.twitch.tv/MinecPlay">
               <button class="Principal"> Cuenta de Twitch </button>
               </a>
               <br>
-              <br>
+              <img src="canal-twitch.png" alt="Asi se ve mi canal de Twitch">
+              </div>
 
+              <div class="canal">
               <a href="https://www.tiktok.com/@m4ti1_i">
                 <button class="Secundario"> Cuenta de Tiktok</button>
               </a>
+              <br>
+              <img src="canal-tiktok.png" alt="Asi se ve mi canal de Tiktok">
               </div>
     </body>
 </html>
